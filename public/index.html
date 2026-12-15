@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KING Sweeper HQ — @KING_sweeper tracker</title>
+<meta name="description" content="Follow @KING_sweeper: live X feed, pump.fun KING__ callouts and wallet, live charts and a public chat.">
+<meta property="og:title" content="KING Sweeper HQ">
+<meta property="og:description" content="Live X feed, pump.fun callouts, wallet, charts and chat for @KING_sweeper.">
+<meta property="og:image" content="/img/banner.jpg">
+<link rel="icon" href="/img/pfp.jpg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top"><img src="/img/pfp.jpg" alt="KING crown logo"><span>KING <b>Sweeper</b> HQ</span></a>
+  <nav>
+    <a href="#feed">X Feed</a><a href="#callouts">Callouts</a><a href="#wallet">Wallet</a><a href="#charts">Charts</a><a href="#chat">Chat</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-img" src="/img/banner.jpg" alt="Three anime Solana cards">
+  <div class="hero-overlay">
+    <img class="avatar" src="/img/pfp.jpg" alt="KING_sweeper avatar">
+    <div>
+      <h1>👑 KING Sweeper HQ</h1>
+      <p>Tweets, callouts, wallet &amp; live charts — all in one throne room.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://twitter.com/intent/follow?screen_name=KING_sweeper" target="_blank" rel="noopener">Follow @KING_sweeper</a>
+        <a class="btn" href="https://pump.fun/u/KING__" target="_blank" rel="noopener">pump.fun/u/KING__</a>
+        <a class="btn" href="#chat">Join the chat</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="grid2">
+    <div class="card" id="feed">
+      <h2>𝕏 &nbsp;Live tweets <small>@KING_sweeper</small></h2>
+      <div class="x-wrap">
+        <a class="twitter-timeline" data-theme="dark" data-height="640" data-dnt="true" data-chrome="noheader nofooter transparent" href="https://twitter.com/KING_sweeper?ref_src=twsrc%5Etfw">Tweets by KING_sweeper</a>
+      </div>
+      <p class="note">If the timeline doesn't load (ad-blockers or X embed limits), open the feed directly:
+        <a href="https://x.com/KING_sweeper" target="_blank" rel="noopener">x.com/KING_sweeper</a>.</p>
+      <a class="btn primary wide" href="https://twitter.com/intent/follow?screen_name=KING_sweeper" target="_blank" rel="noopener">Follow @KING_sweeper on X</a>
+    </div>
+
+    <div class="card" id="callouts">
+      <h2>📣 Callouts <small>from pump.fun</small></h2>
+      <div id="profile-head" class="profile-head"><span class="muted">Loading profile…</span></div>
+      <div id="pinned"></div>
+      <div id="callout-list" class="list"><span class="muted">Loading callouts…</span></div>
+    </div>
+  </section>
+
+  <section class="card" id="wallet">
+    <h2>👛 Wallet <small>KING__ on pump.fun</small></h2>
+    <div class="walletline">
+      <code id="wallet-addr">75fKcDkNUNzpBigDd3znWYiwFVhAgFGMxUMh3pCs9EPu</code>
+      <button class="btn small" id="copy-wallet">Copy</button>
+      <a class="btn small" target="_blank" rel="noopener" href="https://solscan.io/account/75fKcDkNUNzpBigDd3znWYiwFVhAgFGMxUMh3pCs9EPu">Solscan</a>
+      <a class="btn small" target="_blank" rel="noopener" href="https://pump.fun/u/KING__">pump.fun profile</a>
+    </div>
+    <div id="portfolio-stats" class="stats"></div>
+    <div class="grid3">
+      <div><h3>Top holdings</h3><div id="holdings" class="list"><span class="muted">Loading…</span></div></div>
+      <div><h3>Coins created</h3><div id="created" class="list"><span class="muted">Loading…</span></div></div>
+      <div><h3>Recent on-chain activity</h3><div id="activity" class="list"><span class="muted">Loading…</span></div></div>
+    </div>
+    <p class="note" id="data-note"></p>
+  </section>
+
+  <section id="charts">
+    <h2 class="section-title">📈 Live charts</h2>
+    <div class="grid-charts" id="chart-grid"><span class="muted">Loading charts…</span></div>
+  </section>
+
+  <section class="card" id="chat">
+    <h2>💬 Throne room chat <small id="online"></small></h2>
+    <div id="messages" class="messages" aria-live="polite"></div>
+    <form id="chat-form" autocomplete="off">
+      <input id="nick" maxlength="20" placeholder="Nickname" required>
+      <input id="msg" maxlength="300" placeholder="Say something… (max 300 chars)" required>
+      <button class="btn primary" type="submit">Send</button>
+    </form>
+    <p class="note" id="chat-status">Connecting…</p>
+  </section>
+</main>
+
+<footer>
+  <p>KING Sweeper HQ is an unofficial fan tracker. Data from pump.fun, DexScreener and Solana RPC. Not financial advice — memecoins are extremely risky, do your own research.</p>
+</footer>
+
+<script src="/socket.io/socket.io.js"><\/script>
+<script src="/app.js"><\/script>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"><\/script>
+</body>
+</html>
